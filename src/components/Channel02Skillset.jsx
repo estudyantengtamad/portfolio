@@ -4,16 +4,14 @@ function SkillEvidenceRow({ label, usedIn, accentColor }) {
   return (
     <div className="skill-evidence-row">
       <span className="skill-evidence-label">{label}</span>
-      {usedIn && usedIn.length > 0 && (
-        <div className="skill-evidence-chips">
-          <span className="skill-used-prefix">Used in:</span>
-          {usedIn.map((proj) => (
-            <span key={proj} className={`skill-chip chip-${accentColor}`}>
-              {proj}
-            </span>
-          ))}
-        </div>
-      )}
+      <div className="skill-evidence-chips">
+        <span className="skill-used-prefix">Used in:</span>
+        {usedIn.map((proj) => (
+          <span key={proj} className={`skill-chip chip-${accentColor}`}>
+            {proj}
+          </span>
+        ))}
+      </div>
     </div>
   );
 }
@@ -22,16 +20,15 @@ export function Channel02Skillset() {
   const fullStackSkills = [
     { label: "JavaScript", usedIn: ["Kitty's Finds", "Pickle Legends", "Ground Zero", "Lifting Zone"] },
     { label: "React", usedIn: ["Kitty's Finds", "Lifting Zone"] },
-    // TODO: Map Node.js, PHP, Python, MySQL, REST APIs, Git once backend/repo details are confirmed
-    { label: "Node.js", usedIn: [] },
-    { label: "PHP", usedIn: [] },
-    { label: "Python", usedIn: [] },
-    { label: "MySQL", usedIn: [] },
-    { label: "REST APIs", usedIn: [] },
-    { label: "Git", usedIn: [] }
+    { label: "Python", usedIn: ["Ground Zero"] }
   ];
 
-  // TODO: Map Prompt Engineering & Tech Support skills to specific projects if desired
+  const mobileSkills = [
+    { label: "Android Studio", usedIn: ["ECA"] },
+    { label: "Java / Kotlin", usedIn: ["ECA"] },
+    { label: "XML layouts", usedIn: ["ECA"] }
+  ];
+
   const promptSkills = [
     "System prompts",
     "Structured JSON output",
@@ -72,6 +69,18 @@ export function Channel02Skillset() {
 
           <div className="lane-meters">
             {fullStackSkills.map((s) => (
+              <SkillEvidenceRow
+                key={s.label}
+                label={s.label}
+                usedIn={s.usedIn}
+                accentColor="amber"
+              />
+            ))}
+          </div>
+
+          <div className="lane-subgroup-label">MOBILE</div>
+          <div className="lane-meters" style={{ paddingTop: 0 }}>
+            {mobileSkills.map((s) => (
               <SkillEvidenceRow
                 key={s.label}
                 label={s.label}

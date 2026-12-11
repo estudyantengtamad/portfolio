@@ -93,7 +93,7 @@ export const PROJECTS = [
     meta: "WEB · CLIENT DEPLOY / VISIT SITE ↗",
     link: "https://bxugroundzero.vercel.app/home",
     type: "web",
-    stack: ["HTML", "Tailwind CSS", "JavaScript" /* TODO: add backend/db if applicable */],
+    stack: ["HTML", "Tailwind CSS", "JavaScript", "Python"],
     role: "", // TODO: add your role
     repo: "", // TODO: add repo URL if public
     screenshots: [
@@ -183,7 +183,7 @@ export const PROJECTS = [
     meta: "MOBILE APP / @ECAAPP ↗",
     link: "https://www.instagram.com/ecaapp/",
     type: "mobile",
-    stack: [/* TODO: add stack */],
+    stack: ["Android Studio", "Java/Kotlin", "XML"],
     role: "", // TODO: add your role
     repo: "", // TODO: add repo URL if public
     screenshots: [
