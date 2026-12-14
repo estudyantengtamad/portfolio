@@ -20,12 +20,13 @@ export function Channel02Skillset() {
   const fullStackSkills = [
     { label: "JavaScript", usedIn: ["Kitty's Finds", "Pickle Legends", "Ground Zero", "Lifting Zone"] },
     { label: "React", usedIn: ["Kitty's Finds", "Lifting Zone"] },
-    { label: "Python", usedIn: ["Ground Zero"] }
+    { label: "Python", usedIn: ["Ground Zero"] },
+    { label: "Git", usedIn: ["Thesis", "Kitty's Finds", "Pickle Legends", "Ground Zero", "Lifting Zone", "Karlsthetics", "ECA"] }
   ];
 
   const mobileSkills = [
     { label: "Android Studio", usedIn: ["ECA"] },
-    { label: "Java / Kotlin", usedIn: ["ECA"] },
+    { label: "Java", usedIn: ["ECA"] },
     { label: "XML layouts", usedIn: ["ECA"] }
   ];
 

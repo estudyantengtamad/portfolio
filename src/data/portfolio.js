@@ -75,7 +75,7 @@ export const PROJECTS = [
     meta: "CHAMPION · 2019 / OPEN CHANNEL 01 →",
     isChampionJump: true,
     type: "award",
-    stack: [/* TODO: add stack, e.g. "PHP", "MySQL", "JavaScript" */],
+    stack: ["Git" /* TODO: add remaining stack, e.g. "PHP", "MySQL", "JavaScript" */],
     role: "", // TODO: add your role (e.g. "Lead developer")
     repo: "", // TODO: add repo URL if public, or leave empty
     screenshots: [
@@ -93,7 +93,7 @@ export const PROJECTS = [
     meta: "WEB · CLIENT DEPLOY / VISIT SITE ↗",
     link: "https://bxugroundzero.vercel.app/home",
     type: "web",
-    stack: ["HTML", "Tailwind CSS", "JavaScript", "Python"],
+    stack: ["HTML", "Tailwind CSS", "JavaScript", "Python", "Git"],
     role: "", // TODO: add your role
     repo: "", // TODO: add repo URL if public
     screenshots: [
@@ -111,7 +111,7 @@ export const PROJECTS = [
     meta: "WEB · PLATFORM / VISIT SITE ↗",
     link: "https://pickle-legends.vercel.app/",
     type: "web",
-    stack: ["HTML", "Tailwind CSS", "JavaScript", "Google Sign-In" /* TODO: add backend/db */],
+    stack: ["HTML", "Tailwind CSS", "JavaScript", "Google Sign-In", "Git" /* TODO: add backend/db */],
     role: "", // TODO: add your role
     repo: "", // TODO: add repo URL if public
     screenshots: [
@@ -129,7 +129,7 @@ export const PROJECTS = [
     meta: "WEB · E-COMMERCE / VISIT SITE ↗",
     link: "https://liftingzonebutuan.vercel.app/",
     type: "web",
-    stack: ["Next.js", "React", "Tailwind CSS", "JavaScript"],
+    stack: ["Next.js", "React", "Tailwind CSS", "JavaScript", "Git"],
     role: "", // TODO: add your role
     repo: "", // TODO: add repo URL if public
     screenshots: [
@@ -147,7 +147,7 @@ export const PROJECTS = [
     meta: "WEB · COACHING / VISIT SITE ↗",
     link: "https://karlstheticsfitness.vercel.app/",
     type: "web",
-    stack: ["HTML", "Tailwind CSS" /* TODO: add JS/backend if used */],
+    stack: ["HTML", "Tailwind CSS", "Git" /* TODO: add JS/backend if used */],
     role: "", // TODO: add your role
     repo: "", // TODO: add repo URL if public
     screenshots: [
@@ -165,7 +165,7 @@ export const PROJECTS = [
     meta: "WEB · E-COMMERCE / VISIT SITE ↗",
     link: "https://kittyfindsintl.vercel.app/",
     type: "web",
-    stack: ["React", "JavaScript" /* TODO: add CSS/backend */],
+    stack: ["React", "JavaScript", "Git" /* TODO: add CSS/backend */],
     role: "", // TODO: add your role
     repo: "", // TODO: add repo URL if public
     screenshots: [
@@ -183,7 +183,7 @@ export const PROJECTS = [
     meta: "MOBILE APP / @ECAAPP ↗",
     link: "https://www.instagram.com/ecaapp/",
     type: "mobile",
-    stack: ["Android Studio", "Java/Kotlin", "XML"],
+    stack: ["Android Studio", "Java", "XML", "Git"],
     role: "", // TODO: add your role
     repo: "", // TODO: add repo URL if public
     screenshots: [
