@@ -5,15 +5,13 @@ import {
   LINKEDIN_URL,
   RESUME_URL,
   FORMSPREE_ENDPOINT,
-  copyEmailToClipboard,
-  downloadVCard
+  copyEmailToClipboard
 } from "../data/portfolio";
 
 export function Channel05Contact({ onShowToast, formData, setFormData, submitStatus, setSubmitStatus }) {
   const [errors, setErrors] = useState({});
 
   const handleCopyEmail = () => copyEmailToClipboard(onShowToast);
-  const handleSaveVCard = () => downloadVCard(onShowToast);
 
   const validate = () => {
     const errs = {};
@@ -179,13 +177,6 @@ export function Channel05Contact({ onShowToast, formData, setFormData, submitSta
           >
             Download résumé ↓
           </a>
-          <button
-            type="button"
-            className="btn-outlined-mono"
-            onClick={handleSaveVCard}
-          >
-            Save vCard (.vcf)
-          </button>
         </div>
       </div>
 

@@ -99,55 +99,6 @@ export function Channel01Champion() {
           </div>
         </div>
       </div>
-
-      {/* Case Study: How the conflict guard works */}
-      <div className="conflict-guard-block">
-        <div className="conflict-guard-header">
-          <h3 className="conflict-guard-title">How the conflict guard works</h3>
-          <span className="conflict-guard-tag">DETERMINISTIC SLOT LOCK // TODO SNIPPET</span>
-        </div>
-
-        {/* TODO: Paste your real conflict guard snippet from the thesis booking system */}
-        <pre className="conflict-code-block">
-          <code>{`// TODO: Replace with actual conflict guard snippet from the thesis booking system
-function guardConflict(officeId, date, slotStart, existingBookings) {
-  return existingBookings.some(
-    (b) => b.officeId === officeId && b.date === date && b.slotStart === slotStart && b.status !== "CANCELLED"
-  );
-}`}</code>
-        </pre>
-
-        <div className="conflict-shots-slot">
-          <div className="work-screenshot-slot">
-            <img
-              src="/images/projects/thesis-1.webp"
-              alt="Thesis booking system slot view"
-              width={640}
-              height={360}
-              className="work-screenshot-img"
-              loading="lazy"
-              onError={(e) => {
-                e.currentTarget.style.display = "none";
-              }}
-            />
-            <span className="work-screenshot-caption">TODO: add /images/projects/thesis-1.webp</span>
-          </div>
-          <div className="work-screenshot-slot">
-            <img
-              src="/images/projects/thesis-2.webp"
-              alt="Thesis booking system conflict guard view"
-              width={640}
-              height={360}
-              className="work-screenshot-img"
-              loading="lazy"
-              onError={(e) => {
-                e.currentTarget.style.display = "none";
-              }}
-            />
-            <span className="work-screenshot-caption">TODO: add /images/projects/thesis-2.webp</span>
-          </div>
-        </div>
-      </div>
     </section>
   );
 }
