@@ -171,9 +171,8 @@ export function Channel05Contact({ onShowToast, formData, setFormData, submitSta
           )}
           <a
             href={RESUME_URL}
-            download
+            download="Karl_Vincent_Alegrado_Resume.pdf"
             className="btn-outlined-mono"
-            title="TODO: Add resume.pdf"
           >
             Download résumé ↓
           </a>

@@ -1,7 +1,7 @@
 export const EMAIL = "kv.alegrado@gmail.com";
 export const GITHUB_URL = "https://github.com/estudyantengtamad";
 export const LINKEDIN_URL = "https://www.linkedin.com/in/karl-alegrado-679811242/";
-export const RESUME_URL = "/resume.pdf"; // TODO: Add resume.pdf to public/
+export const RESUME_URL = "/resume.pdf";
 export const FORMSPREE_ENDPOINT = "https://formspree.io/f/TODO_YOUR_FORM_ID"; // TODO: Replace with your Formspree form endpoint
 
 // TODO: Update with what you are currently building
