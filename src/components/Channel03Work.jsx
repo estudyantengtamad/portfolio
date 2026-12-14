@@ -186,10 +186,12 @@ export function Channel03Work({ onTuneChannel }) {
                     </div>
                     <div className="work-desc">{proj.desc}</div>
                     <div className="work-submeta">
-                      <span className="work-role-tag">
-                        Role: {proj.role || "TODO: add role"}
-                      </span>
-                      <span>·</span>
+                      {proj.role && (
+                        <>
+                          <span className="work-role-tag">Role: {proj.role}</span>
+                          <span>·</span>
+                        </>
+                      )}
                       <div className="work-stack-list">
                         {proj.stack && proj.stack.length > 0 ? (
                           proj.stack.map((tech) => (
