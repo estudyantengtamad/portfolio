@@ -4,8 +4,7 @@ export const LINKEDIN_URL = "https://www.linkedin.com/in/karl-alegrado-679811242
 export const RESUME_URL = "/resume.pdf";
 export const FORMSPREE_ENDPOINT = "https://formspree.io/f/TODO_YOUR_FORM_ID"; // TODO: Replace with your Formspree form endpoint
 
-// TODO: Update with what you are currently building
-export const CURRENTLY_BUILDING = "TODO: Add what you are currently building";
+export const CURRENTLY_BUILDING = "I'm currently building a Pickleball System for a Client";
 
 export function copyEmailToClipboard(onShowToast) {
   if (navigator.clipboard && navigator.clipboard.writeText) {
